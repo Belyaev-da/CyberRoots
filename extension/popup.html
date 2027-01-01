@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<style>
+body{width:365px;margin:16px;background:#eff6f7;color:black;font:14px system-ui}
+input,select,textarea,button{box-sizing:border-box;width:100%;margin:4px 0;padding:9px;border:1px solid #87a7af;border-radius:8px;font:inherit;color:black;background:white}
+button{background:#a5eedb;font-weight:600;cursor:pointer}button:disabled{background:#ddd}
+div{display:flex;gap:6px}output{display:block;padding:6px;overflow-wrap:anywhere}
+body{font-family:Segoe UI,sans-serif;background:#080e23;color:#eefafa}h3{color:#65f5da;font-size:21px;margin:12px 0}button{background:#65f5da;border:0}button:disabled{background:#334762;color:#ccdaef}output{color:#65f5da}#download{background:#f9adfc}
+</style>
+<button id="batch">Массовый сбор и поиск · 3.4</button><button id="settings">⚙ Настройки</button><h3>КиберКорни · Поиск</h3>
+<label>Список анкет JSON<input id="file" type="file" accept=".json"></label>
+<input id="filter" placeholder="Найти по фамилии или году">
+<select id="person" aria-label="Анкета"></select>
+<input id="query" placeholder="Запрос в Яндекс Архивах">
+<select id="sites" aria-label="Источник"></select><div><button id="ya">Искать в архиве</button><button id="god">Открыть источник</button></div>
+<button id="read">Прочитать выделение или открытую карточку</button>
+<textarea id="preview" rows="6" placeholder="Проверьте текст перед сохранением"></textarea>
+<button id="save" disabled>Сохранить как гипотезу</button>
+<button id="download">Выгрузить JSON</button>
+<output id="status" role="status"></output><script src="sources.js"></script><script src="popup.js"></script></html>

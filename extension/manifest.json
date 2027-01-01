@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "КиберКорни | Familio, MyHeritage, Genotek и Яндекс Архивы",
+  "version": "3.4",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://yandex.ru/*",
+    "https://www.myheritage.com/*",
+    "https://myheritage.com/*"
+  ],
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "options_page": "options.html",
+  "optional_host_permissions": [
+    "https://lk.genotek.ru/*",
+    "https://familio.org/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; form-action 'none'; connect-src 'none'"
+  },
+  "description": "Поиск по архивам, сверка семейных записей и экспорт родословной в GEDCOM."
+}

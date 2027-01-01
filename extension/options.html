@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>КиберКорни · Источники</title>
+<style>body{max-width:740px;margin:6vh auto;padding:20px;background:#080e23;color:white;font:17px/1.5 "Segoe UI",sans-serif}img{vertical-align:middle}section,form{padding:18px;border:1px solid #335571;background:#111c37;border-radius:16px;margin:14px 0}input,button{padding:11px;border:0;border-radius:9px;color:black;font:inherit;margin:5px 0}input:not([type=checkbox]){width:100%;box-sizing:border-box}button{background:#65f5da;cursor:pointer;margin-right:10px}input[type=checkbox]{width:20px;height:20px;vertical-align:middle;accent-color:#54ffdc}small{display:block;color:#b8cce1;overflow-wrap:anywhere}output{color:#7bffed}a{color:#77f9ee}</style>
+<h1><img src="128.png" width="56"> Настройки источников</h1>
+<section><h2>Папка и экспорт</h2>
+<button id="choose24">Выбрать папку</button><button id="off24">Отключить папку</button>
+<small>После сбора появится новая папка «КиберКорни» с датой выгрузки. Внутри · источник, фамилия, персона и записи на проверку.</small>
+<label><input type="checkbox" id="ged24"> GEDCOM 5.5.1 · UTF-8</label>
+<small>Для связей и биографий загрузите «Дерево для экспорта.json». Без него доступны имена и даты рождения. Для AT4, AT5 и ATDB импортируйте GEDCOM в «Древо жизни» нужной версии.</small>
+<input id="load24" type="file" accept=".json">
+<button id="now24">Сохранить сейчас</button><br><output id="info24"></output></section><form><label>Название дерева или ветви<input id="name" required maxlength="90" placeholder="Например, Материнская ветвь"></label>
+<label>Ссылка на страницу<input id="url" required type="url" placeholder="https://lk.genotek.ru/genealogical-tree"></label>
+<small>MyHeritage, Familio и Genotek · сбор видимых карточек. На других сайтах доступно ручное чтение добавленной страницы. Используйте постоянные ссылки без паролей и кодов входа.</small>
+<button>Добавить источник</button><button type="button" id="gen">Подключить Genotek</button><button type="button" id="fam">Подключить Familio</button></form>
+<output role="status"></output><h2>Мои источники</h2><div id="list"></div>
+<label><input id="ya" type="checkbox"> После сбора искать имена в Яндекс Архивах</label>
+<p>Изменения применяются при следующем запуске. Выключение или удаление ссылки сохраняет прежние результаты.</p>
+<script src="sources.js"></script><script src="chronicles.js"></script><script src="archive.js"></script><script src="options.js"></script></html>
